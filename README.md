@@ -2,6 +2,7 @@
 
 An interactive map of street-level crime in London, built with **R Shiny** and **Leaflet**.
 
+🔗 **Live demo:** https://dhq0mr-shaesta0nasir0syeda.shinyapps.io/london-crime-map/
 ![London Crime Map screenshot](screenshot.png)
 
 ## What it does
